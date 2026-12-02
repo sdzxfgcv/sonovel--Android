@@ -35,6 +35,7 @@ android {
         targetSdk = 35
         versionCode = 3
         versionName = "3.0"
+        ndk { abiFilters += listOf("arm64-v8a") }
 
         buildConfigField("String", "UPDATE_URL", "\"$updateUrl\"")
         buildConfigField("String", "UMENG_APPKEY", "\"$umengAppKey\"")
